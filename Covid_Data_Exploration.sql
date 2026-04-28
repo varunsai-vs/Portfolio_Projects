@@ -1,3 +1,5 @@
+-- COVID DATA EXPLORATION USING SQL
+
 -- probability of dying
 
 select location,date,total_cases,total_deaths,round(((total_deaths/total_cases)*100),2) as death_percentage
